@@ -1,0 +1,8 @@
+{
+  "name": "Virtual AI Coach",
+  "description": "An AI-powered virtual coach that tracks exercises via webcam using a YOLOv8-pose model running in the browser via WebAssembly (WASM).",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}
